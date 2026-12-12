@@ -463,11 +463,11 @@
     </div>
 
     <div class="contact-form">
-      <form action="https://formsubmit.co/contato@verumlex.com.br" method="POST">
-        <input type="hidden" name="_subject" value="Nova Solicitação — Site VerumLex">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://verumlex.com.br">
+      <form id="formContato" action="/api/contato" method="POST" novalidate>
+        <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">
+          <label for="site">Não preencha este campo</label>
+          <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
+        </div>
 
         <div class="form-row">
           <div class="form-group">
@@ -515,9 +515,14 @@
           <textarea id="mensagem" name="mensagem" required placeholder="Descreva brevemente a situação: tipo de ação, valor em discussão, questão técnica central e o que você precisa..."></textarea>
         </div>
 
+        <div class="form-group form-consent">
+          <label><input type="checkbox" id="consentimento" name="consentimento" required> Concordo que a VerumLex use estes dados apenas para responder a esta solicitação, conforme a LGPD (Lei 13.709/2018).</label>
+        </div>
+
         <button type="submit" class="btn btn-gold btn-submit">
           <i class="fa-solid fa-paper-plane"></i> Enviar Solicitação
         </button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
 
@@ -612,6 +617,35 @@
       }
     });
   });
+
+  // Formulário de contato: envia para o Worker /api/contato (Cloudflare)
+  (function () {
+    var f = document.getElementById('formContato');
+    if (!f) return;
+    var st = document.getElementById('formStatus');
+    var bt = f.querySelector('button[type=submit]');
+    var falha = 'Não foi possível enviar agora. Escreva para contato@verumlex.com.br.';
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+      if (!v('nome') || !v('mensagem') || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))) {
+        st.textContent = 'Preencha nome, e-mail válido e resumo do caso.'; st.className = 'form-status erro'; return;
+      }
+      if (!document.getElementById('consentimento').checked) {
+        st.textContent = 'Marque a concordância com o uso dos dados para podermos responder.'; st.className = 'form-status erro'; return;
+      }
+      var dados = { nome: v('nome'), email: v('email'), perfil: v('perfil'), area: v('area'), mensagem: v('mensagem'), site: v('site'), consentimento: true };
+      bt.disabled = true; st.textContent = 'Enviando...'; st.className = 'form-status';
+      fetch(f.getAttribute('action'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(dados) })
+        .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+        .then(function (r) {
+          if (r.ok) { f.reset(); st.textContent = 'Solicitação enviada. Respondemos em até 24 horas úteis.'; st.className = 'form-status ok'; }
+          else { st.textContent = r.erro || falha; st.className = 'form-status erro'; }
+        })
+        .catch(function () { st.textContent = falha; st.className = 'form-status erro'; })
+        .then(function () { bt.disabled = false; });
+    });
+  })();
 </script>
 
 </body>

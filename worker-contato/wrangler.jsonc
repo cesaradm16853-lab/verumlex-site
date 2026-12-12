@@ -1,0 +1,20 @@
+{
+  // Worker do formulário de contato. Publicar com: npx wrangler deploy
+  "name": "verumlex-contato",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "verumlex.com.br/api/contato", "zone_name": "verumlex.com.br" },
+    { "pattern": "www.verumlex.com.br/api/contato", "zone_name": "verumlex.com.br" }
+  ],
+  "send_email": [
+    { "name": "EMAIL" }
+  ],
+  "vars": {
+    "REMETENTE": "site@verumlex.com.br",
+    "DESTINO": "contato@verumlex.com.br"
+  }
+  // Se a Cloudflare recusar o envio para contato@ (erro E_RECIPIENT_NOT_ALLOWED),
+  // troque DESTINO pelo e-mail pessoal verificado no Email Routing (painel > Variables).
+  // Opcional, anti-robô: npx wrangler secret put TURNSTILE_SECRET
+}
