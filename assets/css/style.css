@@ -954,3 +954,16 @@ img { max-width: 100%; display: block; }
 .demo-table td:first-child strong { color:#fff; display:block; }
 .pill { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.75rem; font-weight:600; color:#1d2336; background:var(--c); white-space:nowrap; }
 @media (max-width:900px) { .teia { grid-template-columns:minmax(0,1fr); } .teia-center { order:-1; } }
+
+/* ════ HERO CENTRALIZADO (abertura do site anterior) ════ */
+.hero-inner { grid-template-columns: minmax(0,1fr); gap: 56px; text-align: center; }
+.hero-text-block { max-width: 820px; margin: 0 auto; }
+.hero-eyebrow::before { display: none; }
+.hero-title { font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1.08; margin-bottom: 20px; }
+.hero-sub { font-size: clamp(1.1rem, 2vw, 1.4rem); color: var(--gold-light); margin-bottom: 20px; }
+.hero-text { max-width: 680px; margin-left: auto; margin-right: auto; }
+.hero-buttons, .hero-stats { justify-content: center; }
+.hero-panel { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; padding: 24px; text-align: left; }
+.hero-panel-title { grid-column: 1 / -1; text-align: center; }
+.hero-panel .hero-email { grid-column: 1 / -1; justify-content: center; }
+@media (max-width: 900px) { .hero-panel { grid-template-columns: minmax(0,1fr); } }
