@@ -4,16 +4,16 @@
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
-  /* Marca VerumLex: azul-marinho #29314b e dourado #bf8f00 (logo oficial) */
+  /* Marca VerumLex: azul-marinho #0D1B2A e dourado #BF8F00 (definido pelo Cesar em 12/12/2026) */
   --gold:       #bf8f00;
   --gold-light: #d9a514;
   --gold-glow:  rgba(191,143,0,0.14);
-  --bg:         #232a40;
-  --s1:         #29314b;
-  --s2:         #2f3854;
-  --s3:         #364061;
-  --border:     #354061;
-  --border-hi:  #46527a;
+  --bg:         #0d1b2a;
+  --s1:         #132436;
+  --s2:         #1a2d42;
+  --s3:         #213650;
+  --border:     #1f3248;
+  --border-hi:  #2c4560;
   --text:       #eceef3;
   --muted:      #b3b8c9;
   --dim:        #8f96ad;
@@ -83,7 +83,7 @@ img { max-width: 100%; display: block; }
 }
 .btn-gold {
   background: var(--gold);
-  color: #1d2336;
+  color: #0d1b2a;
 }
 .btn-gold:hover {
   background: var(--gold-light);
@@ -118,7 +118,7 @@ img { max-width: 100%; display: block; }
   top: 0; left: 0; right: 0;
   z-index: 1000;
   padding: 20px 0;
-  background: rgba(35,42,64,0.88);
+  background: rgba(13,27,42,0.88);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border);
@@ -701,7 +701,7 @@ img { max-width: 100%; display: block; }
 
 /* ════ FOOTER ════ */
 .footer {
-  background: #1d2336;
+  background: #0d1b2a;
   border-top: 1px solid var(--border);
   padding: 64px 0 32px;
 }
@@ -906,7 +906,7 @@ img { max-width: 100%; display: block; }
     display: none;
     position: absolute;
     top: 100%; left: 0; right: 0;
-    background: rgba(35,42,64,0.98);
+    background: rgba(13,27,42,0.98);
     padding: 24px;
     border-bottom: 1px solid var(--border);
     flex-direction: column;
@@ -952,7 +952,7 @@ img { max-width: 100%; display: block; }
 .demo-table th { text-align:left; color:var(--gold-light); font-weight:600; padding:10px; border-bottom:1px solid var(--border-hi); }
 .demo-table td { vertical-align:top; padding:10px; border-bottom:1px solid var(--border); color:var(--muted); }
 .demo-table td:first-child strong { color:#fff; display:block; }
-.pill { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.75rem; font-weight:600; color:#1d2336; background:var(--c); white-space:nowrap; }
+.pill { display:inline-block; padding:2px 10px; border-radius:999px; font-size:0.75rem; font-weight:600; color:#0d1b2a; background:var(--c); white-space:nowrap; }
 @media (max-width:900px) { .teia { grid-template-columns:minmax(0,1fr); } .teia-center { order:-1; } }
 
 /* ════ HERO CENTRALIZADO (abertura do site anterior) ════ */
