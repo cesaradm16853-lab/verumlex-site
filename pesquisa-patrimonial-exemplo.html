@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesquisa Patrimonial: exemplo de relatório — VerumLex</title>
+  <meta name="description" content="Exemplo demonstrativo, com dados fictícios, de como a VerumLex organiza a pesquisa patrimonial: fonte, data, classificação e o que falta comprovar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=3.1">
+  <link rel="icon" type="image/svg+xml" href="assets/img/simbolo.svg">
+  <meta name="theme-color" content="#29314b">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/img/logo.svg" alt="VerumLex — Ciência aplicada à verdade dos fatos">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#servicos">Serviços</a></li>
+      <li><a href="index.html#quem-somos">Quem Somos</a></li>
+      <li><a href="index.html#artigos">Artigos</a></li>
+    </ul>
+    <a href="index.html#contato" class="btn btn-gold nav-cta">Falar com o Perito</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile-menu" id="navMobile">
+    <a href="index.html#servicos">Serviços</a>
+    <a href="index.html#quem-somos">Quem Somos</a>
+    <a href="index.html#artigos">Artigos</a>
+    <a href="index.html#contato" style="color:var(--gold)">Falar com o Perito</a>
+  </div>
+</nav>
+
+<main class="article-page">
+  <div class="container">
+
+    <a href="index.html#servicos" class="article-back">
+      <i class="fa-solid fa-arrow-left"></i> Voltar aos serviços
+    </a>
+
+    <div class="article-page-header">
+      <span class="article-page-tag">Pesquisa Patrimonial · Exemplo demonstrativo</span>
+      <h1 class="article-page-title">Como o relatório organiza o que encontra</h1>
+      <div class="article-meta"><span>Cada ponto do mapa traz a fonte, a data e o que ainda falta comprovar.</span></div>
+    </div>
+
+    <div class="article-divider"></div>
+
+    <div class="article-content">
+      <span class="demo-badge">Exemplo demonstrativo · todos os dados são fictícios</span>
+      <p>A pesquisa patrimonial da VerumLex não entrega uma lista solta de achados. Cada informação é classificada como <strong>fato documentado</strong>, <strong>indício</strong>, <strong>hipótese</strong> ou <strong>lacuna de pesquisa</strong>, com a fonte, a data da consulta, o que ainda falta comprovar e a limitação daquela fonte.</p>
+
+      <div class="teia" role="img" aria-label="Mapa de vínculos do executado fictício">
+        <div class="teia-col"><div class="teia-node k-fato"><small>Vínculo societário</small><strong>Sociedade Alfa Ltda.</strong><span>Sócio-administrador desde 2019</span></div><div class="teia-node k-fato"><small>Registro imobiliário</small><strong>Imóvel urbano</strong><span>Matrícula nº 00.000 (fictícia)</span></div><div class="teia-node k-indicio"><small>Endereço</small><strong>Endereço comercial</strong><span>Coincide com a sede da Sociedade Alfa</span></div><div class="teia-node k-hipotese"><small>Possível vínculo</small><strong>Sociedade Beta Ltda.</strong><span>Mesmo sócio-administrador</span></div></div>
+        <div class="teia-center"><small>Executado</small><strong>Pessoa fictícia</strong><br><span style="font-size:0.8rem;color:var(--muted)">Exemplo</span></div>
+        <div class="teia-col"><div class="teia-node k-fato"><small>Consta dos autos</small><strong>Crédito em outro processo</strong><span>Pedido de penhora no rosto dos autos</span></div><div class="teia-node k-fato"><small>Base veicular</small><strong>Veículo</strong><span>Sem restrição registrada</span></div><div class="teia-node k-lacuna"><small>Lacuna</small><strong>Vínculo bancário</strong><span>Instituições ainda não identificadas</span></div><div class="teia-node k-indicio"><small>Indício</small><strong>Fonte pagadora</strong><span>Possível renda recorrente</span></div></div>
+      </div>
+
+      <div class="demo-table"><table>
+        <thead><tr><th>Item</th><th>Classificação</th><th>Fonte e data</th><th>O que falta comprovar</th><th>Limitação</th></tr></thead>
+        <tbody><tr><td><strong>Sociedade Alfa Ltda.</strong>Sócio-administrador desde 2019</td><td><span class="pill k-fato">Fato documentado</span></td><td>Ficha cadastral da Junta Comercial (fictícia), 10/03/2026</td><td>Valor econômico da participação, que depende de apuração. O ato societário traz apenas o valor nominal.</td><td>Atos arquivados até a data da consulta; alterações posteriores podem não constar.</td></tr><tr><td><strong>Imóvel urbano</strong>Matrícula nº 00.000 (fictícia)</td><td><span class="pill k-fato">Fato documentado</span></td><td>Certidão de matrícula do cartório (fictícia), 12/03/2026</td><td>Situação atual de posse e eventual penhorabilidade, que é avaliação do advogado.</td><td>A certidão mostra a titularidade na data de emissão. Não substitui certidão atualizada.</td></tr><tr><td><strong>Endereço comercial</strong>Coincide com a sede da Sociedade Alfa</td><td><span class="pill k-indicio">Indício</span></td><td>Cadastro empresarial público (fictício), 10/03/2026</td><td>Confirmar se o executado realmente atua nesse local.</td><td>Sede declarada não é endereço profissional confirmado.</td></tr><tr><td><strong>Sociedade Beta Ltda.</strong>Mesmo sócio-administrador</td><td><span class="pill k-hipotese">Hipótese</span></td><td>Cruzamento de cadastros públicos (fictício), 11/03/2026</td><td>Documento societário que confirme o vínculo e a data de entrada.</td><td>Possibilidade analítica, ainda sem documento. Não é conclusão.</td></tr><tr><td><strong>Crédito em outro processo</strong>Pedido de penhora no rosto dos autos</td><td><span class="pill k-fato">Fato documentado</span></td><td>Decisão judicial, consulta pública do PJe (fictícia), 04/11/2026</td><td>Resultado do pedido e valor efetivamente disponível.</td><td>Só são lidos os documentos públicos. Petições sem texto público ficam como lacuna.</td></tr><tr><td><strong>Veículo</strong>Sem restrição registrada</td><td><span class="pill k-fato">Fato documentado</span></td><td>Consulta ao órgão de trânsito (fictícia), 12/03/2026</td><td>Valor de mercado e situação física do bem.</td><td>A ausência de restrição registrada não indica, por si só, livre disponibilidade.</td></tr><tr><td><strong>Vínculo bancário</strong>Instituições ainda não identificadas</td><td><span class="pill k-lacuna">Lacuna de pesquisa</span></td><td>Fonte não examinada nesta etapa</td><td>Consulta própria, quando houver autorização e base legal.</td><td>Informação protegida não é acessada por iniciativa própria.</td></tr><tr><td><strong>Fonte pagadora</strong>Possível renda recorrente</td><td><span class="pill k-indicio">Indício</span></td><td>Documento público dos autos (fictício), 20/09/2026</td><td>Natureza e continuidade do pagamento.</td><td>Indício objetivo, sem conclusão sobre valor ou penhorabilidade.</td></tr></tbody>
+      </table></div>
+
+      <div class="article-callout">
+        <p>Vínculo não é patrimônio nem responsabilidade: o mapa mostra relações documentadas e o que ainda precisa ser verificado. A avaliação jurídica e as medidas processuais permanecem com o escritório. Nenhum dado real foi usado nesta demonstração.</p>
+      </div>
+
+      <p><a href="assets/docs/teia-demonstrativa.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Baixar o exemplo em PDF</a></p>
+
+      <div class="article-cta">
+        <h3>Precisa localizar bens em uma execução?</h3>
+        <p>Envie o número do processo e a fase atual. Respondemos com uma avaliação preliminar do que pode ser pesquisado.</p>
+        <a href="index.html#contato" class="btn btn-gold">Falar com o Perito</a>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p>&copy; 2026 VerumLex. Todos os direitos reservados.</p>
+      <a href="index.html" style="font-size:0.76rem;color:var(--dim)">← Voltar ao site</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('scroll', function() {
+    var p = document.getElementById('scrollProgress');
+    var h = document.documentElement;
+    var pct = (h.scrollTop || document.body.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    if (p) p.style.width = pct + '%';
+    var nav = document.getElementById('navbar');
+    if (nav) nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('navMobile');
+  if (toggle && menu) {
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      menu.classList.toggle('open');
+    });
+  }
+</script>
+</body>
+</html>
