@@ -17,8 +17,7 @@ da própria Cloudflare. Nenhum serviço de terceiros (como o FormSubmit) é usad
 - O envio por Workers exige o domínio habilitado para envio de e-mail na Cloudflare
   (Email Service). Documentação:
   https://developers.cloudflare.com/email-service/api/send-emails/workers-api/
-- Se o envio para contato@ for recusado (`E_RECIPIENT_NOT_ALLOWED`), troque a variável
-  `DESTINO` pelo e-mail para onde o contato@ já é redirecionado (endereço verificado).
+- `DESTINO` é um secret: o destino verificado do Email Routing (para onde o contato@ já encaminha).
 
 ## Opcional: anti-robô (Turnstile)
 

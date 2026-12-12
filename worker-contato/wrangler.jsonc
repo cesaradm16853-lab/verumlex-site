@@ -11,10 +11,10 @@
     { "name": "EMAIL" }
   ],
   "vars": {
-    "REMETENTE": "site@verumlex.com.br",
-    "DESTINO": "contato@verumlex.com.br"
+    "REMETENTE": "site@verumlex.com.br"
   }
-  // Se a Cloudflare recusar o envio para contato@ (erro E_RECIPIENT_NOT_ALLOWED),
-  // troque DESTINO pelo e-mail pessoal verificado no Email Routing (painel > Variables).
+  // DESTINO fica como secret (não aparece no repositório). Sem o Email Sending
+  // habilitado no domínio, precisa ser um destino VERIFICADO do Email Routing
+  // (o mesmo para onde contato@ encaminha):  npx wrangler secret put DESTINO
   // Opcional, anti-robô: npx wrangler secret put TURNSTILE_SECRET
 }
